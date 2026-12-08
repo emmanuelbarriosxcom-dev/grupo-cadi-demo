@@ -1,0 +1,30 @@
+SITIO WEB – GRUPO CADI
+======================
+
+Contenido
+---------
+index.html         Inicio
+desarrollos.html   Desarrollos (con filtro por precio y estado de obra)
+trayectoria.html   Nuestra Trayectoria
+contacto.html      Contacto / Agendar cita
+img/               Todas las imágenes y logotipos
+js/cadi.js         Código de las galerías, filtros y formulario (sin dependencias)
+
+Cómo publicarlo
+---------------
+Sube TODO el contenido de esta carpeta (los 4 .html y las carpetas img y js)
+a la raíz de tu hosting (cPanel / public_html, Netlify, Vercel, GitHub Pages, etc.).
+index.html es la página principal. No requiere base de datos ni PHP.
+
+Pendientes antes de publicar
+----------------------------
+1. [TELÉFONO]: aparece en el pie de página y en Contacto. Reemplázalo por el número real.
+2. [MAPA DE UBICACIÓN]: en contacto.html. Puedes pegar ahí el código <iframe> de Google Maps.
+3. Redes sociales: los botones de Facebook, Instagram y LinkedIn apuntan a "#".
+   Cambia href="#" por las URLs reales.
+4. Botón de WhatsApp: hoy lleva a contacto.html. Para abrir WhatsApp directo usa
+   href="https://wa.me/52XXXXXXXXXX".
+5. Formulario de contacto: muestra el mensaje de "Gracias" pero NO envía los datos
+   a ningún correo. Para recibirlos hay que conectarlo a un servicio de formularios
+   (Formspree, Netlify Forms, o un script del hosting).
+6. "Términos y condiciones" apunta a "#".
